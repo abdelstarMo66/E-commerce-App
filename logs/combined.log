@@ -1,0 +1,5 @@
+{"level":"info","message":"Server started on port 6000 in production  mode","service":"store-app","timestamp":"2026-02-19T11:48:13.767Z"}
+{"level":"info","message":"Received SIGINT. Starting graceful shutdown...","service":"store-app","timestamp":"2026-02-19T11:48:37.780Z"}
+{"level":"info","message":"Server started on port 6000 in development mode","service":"store-app","timestamp":"2026-02-19T14:55:08.413Z"}
+{"level":"info","message":"Server started on port 6000 in development mode","service":"store-app","timestamp":"2026-02-19T14:55:10.330Z"}
+{"level":"info","message":"Server started on port 6000 in development mode","service":"store-app","timestamp":"2026-02-19T14:57:01.167Z"}

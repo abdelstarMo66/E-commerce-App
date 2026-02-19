@@ -1,0 +1,30 @@
+{
+  "name": "store_app",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Muhammed",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start:dev": "node --watch app.js",
+    "start:stage": "SET NODE_ENV=production & node --watch app.js",
+    "start:prod": "SET NODE_ENV=production & node app.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "clinic": "^13.0.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "libphonenumber-js": "^1.12.35",
+    "mongoose": "^9.1.5",
+    "morgan": "^1.10.1",
+    "winston": "^3.19.0"
+  }
+}
